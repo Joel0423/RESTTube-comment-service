@@ -40,6 +40,11 @@
 - **Response:**
   - `{ "id": comment_id, "deleted": True }`
 
+## Delete specific video all Comment
+- **Method:** DELETE
+- **Route:** `/comments/video/{video_id}`
+- **Description:** Delete all comments for a video, when video is being deleted.
+
 ---
 
 ### Notes
