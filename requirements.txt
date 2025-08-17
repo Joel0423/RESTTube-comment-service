@@ -1,0 +1,7 @@
+fastapi
+pymysql
+requests
+uvicorn
+cryptography
+sqlalchemy
+python-multipart
