@@ -40,3 +40,8 @@ def delete_comment(db: Session, comment_id: int):
         db.delete(comment)
         db.commit()
     return comment
+
+def delete_comments_by_video(db: Session, video_id: int):
+    db.query(Comment).filter(Comment.video_id == video_id).delete()
+    db.commit()
+    return True

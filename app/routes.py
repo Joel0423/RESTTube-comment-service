@@ -48,3 +48,9 @@ def delete_comment_route(comment_id: int, db: Session = Depends(get_db)):
     if not comment:
         raise HTTPException(status_code=404, detail="Comment not found")
     return {"id": comment_id, "deleted": True}
+
+@router.delete("/comments/video/{video_id}")
+def delete_comments_by_video_route(video_id: int, db: Session = Depends(get_db)):
+    from app.crud import delete_comments_by_video
+    delete_comments_by_video(db, video_id)
+    return {"video_id": video_id, "deleted": True}
